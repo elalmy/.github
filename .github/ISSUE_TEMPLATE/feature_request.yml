@@ -1,0 +1,16 @@
+name: Feature request / اقتراح
+description: Suggest an idea. You can write in English or Arabic.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve? / هيحل مشكلة إيه؟
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What do you suggest? / اقتراحك إيه؟
+    validations:
+      required: true

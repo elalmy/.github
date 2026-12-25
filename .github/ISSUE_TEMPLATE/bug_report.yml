@@ -1,0 +1,38 @@
+name: Bug report / مشكلة
+description: Something does not work as it should. You can write in English or Arabic.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / إيه اللي حصل؟
+      description: What you expected, and what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / خطوات تكرار المشكلة
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / الإصدار
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment / بيئة التشغيل
+      description: WordPress, PHP, WooCommerce, browser or Docker versions, whichever applies.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots / السجل أو صور
+      description: Remove customer data, API keys and access tokens first. شيل بيانات العملاء والمفاتيح الأول.

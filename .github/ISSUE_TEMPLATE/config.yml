@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Product guides
+    url: https://ahmed-abdelhamed.com/en/products/
+    about: Setup guides and details for every product.
+  - name: Custom work / شغل مخصوص
+    url: https://ahmed-abdelhamed.com/en/services/
+    about: Integrations, migrations and store setup.
